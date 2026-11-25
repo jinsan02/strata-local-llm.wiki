@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/jinsan02/strata-local-llm/main/assets/icons/calendar-range.svg" width="30" align="top"> WBS
+# WBS
 
 8일(2026-11-18 ~ 11-25), 커밋 230개. 커밋 종류: `record` 측정 기록 · `feat` 기능 · `fix` 수정 · `docs` 문서 · `chore` 환경 · 설정 · `model` 모델 파일.
 

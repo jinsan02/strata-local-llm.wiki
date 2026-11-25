@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/jinsan02/strata-local-llm/main/assets/icons/flask-conical.svg" width="30" align="top"> strata-local-llm 위키
+# strata-local-llm 위키
 
 RTX 5070 Ti 16GB · RAM 32GB PC 한 대에서 Qwen3.6-35B-A3B 를 STRATA 엔진으로 돌려 **로컬 코딩 워커**를 만든 실험(2026-11-18 ~ 11-25)의 상세 설명이다. 요약은 [README](https://github.com/jinsan02/strata-local-llm#readme), 수치 원본은 [`experiments/LEDGER.tsv`](https://github.com/jinsan02/strata-local-llm/blob/main/experiments/LEDGER.tsv), 결정 기록은 [`STATE.md`](https://github.com/jinsan02/strata-local-llm/blob/main/STATE.md).
 
