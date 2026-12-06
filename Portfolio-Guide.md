@@ -15,6 +15,6 @@ flowchart LR
 
 ## 결과
 
-30개 과제 × 3회 중 68/90회 통과했습니다. 버그 보고·실패 테스트 수정은 34/36회, 테스트 작성은 5/12회였습니다. 위임할 작업을 고를 때 두 유형을 구분합니다.
+30개 과제 × 3회 중 65/90회 통과했습니다(엄격 채점, 처음 집계 68/90). 버그 보고·실패 테스트 수정은 34/36회, 테스트 작성은 2/12회였습니다. 위임할 작업을 고를 때 두 유형을 구분합니다.
 
 [기존 실험 데이터 모델](https://github.com/jinsan02/strata-local-llm/wiki/실험-데이터-모델) · [기존 평가 설계](https://github.com/jinsan02/strata-local-llm/wiki/평가-설계) · [최종 보고서](https://github.com/jinsan02/strata-local-llm/wiki/최종-보고서)
